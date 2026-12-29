@@ -1,0 +1,13 @@
+# Artefacts de compilation devkitPro / libnds
+build/
+*.o
+*.d
+*.elf
+*.map
+*.arm9
+*.arm7
+*.bin
+
+# Le .nds compile est volontairement versionne : il permet de tester
+# le projet sans installer devkitPro (le README y renvoie).
+!ds-mycelium.nds
