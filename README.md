@@ -168,3 +168,7 @@ Seules libs : `-lnds9 -lm` (pas de Wi-Fi ni de SD pour l'instant).
 - Petits clics audibles quand le filtre bouge vite (la forme d'onde est réécrite pendant qu'elle joue).
 - Une seule vue en haut.
 - Pas de sauvegarde.
+
+## Licence
+
+MIT, voir [LICENSE](LICENSE).
