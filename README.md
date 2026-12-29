@@ -157,7 +157,7 @@ Le côté CS-80 : dents de scie doublées et désaccordées, attaque lente, filt
 Même chaîne que ds-drone : devkitARM + libnds 2 (calico). Dans `C:\devkitPro\msys2` :
 
 ```
-cd /c/Users/cube/Documents/NDS/ds-mycelium
+cd /c/chemin/vers/ds-mycelium
 make
 ```
 
